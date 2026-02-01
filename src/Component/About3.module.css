@@ -1,0 +1,80 @@
+.section {
+  padding: 100px 0;
+  background: #f9fbff;
+  margin-top: -10%;
+}
+
+/* FULL IMAGE */
+.banner img {
+  width: 50%;
+  height: auto;
+  display: block;
+  margin: auto;
+  margin-bottom: 80px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 35px 30px;
+  border-radius: 18px;
+  text-align: left;
+  transition: 0.4s ease;
+  cursor: pointer;
+  height: 100%;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+.card:hover {
+  background: #1b4dd8;
+  transform: translateY(-10px);
+}
+
+/* NUMBER */
+.number {
+  font-size: 38px;
+  font-weight: 700;
+  color: #1b4dd8;
+  display: block;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.card:hover .number {
+  color: white;
+}
+
+.card h4 {
+  font-weight: 700;
+  color: #0b2c6a;
+  margin-bottom: 12px;
+}
+
+.card:hover h4 {
+  color: white;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #666;
+}
+
+.card:hover p {
+  color: #e5e9ff;
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+  .section {
+    padding: 60px 0;
+  }
+
+  .banner img {
+    margin-bottom: 50px;
+  }
+
+  .card {
+    text-align: center;
+  }
+}
